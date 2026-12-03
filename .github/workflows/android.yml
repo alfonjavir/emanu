@@ -1,0 +1,58 @@
+name: Construir Emanú para Android
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+
+      - name: Instalar y copiar la app web al proyecto Android
+        run: |
+          npm ci
+          npx cap sync android
+
+      - name: APK para instalar directo (Joaquín, familia, pruebas)
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Firma para Play Store (solo si ya cargaste los secretos)
+        if: ${{ env.HAS_KEY == 'true' }}
+        env:
+          HAS_KEY: ${{ secrets.EMANU_KEYSTORE_BASE64 != '' }}
+          EMANU_STORE_PASSWORD: ${{ secrets.EMANU_STORE_PASSWORD }}
+          EMANU_KEY_ALIAS: ${{ secrets.EMANU_KEY_ALIAS }}
+          EMANU_KEY_PASSWORD: ${{ secrets.EMANU_KEY_PASSWORD }}
+        working-directory: android
+        run: |
+          echo "${{ secrets.EMANU_KEYSTORE_BASE64 }}" | base64 -d > $RUNNER_TEMP/upload.keystore
+          export EMANU_KEYSTORE=$RUNNER_TEMP/upload.keystore
+          ./gradlew bundleRelease --no-daemon
+
+      - name: Renombrar
+        run: |
+          mkdir -p salida
+          cp android/app/build/outputs/apk/debug/app-debug.apk salida/Emanu.apk
+          cp android/app/build/outputs/bundle/release/*.aab salida/Emanu-playstore.aab 2>/dev/null || true
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Emanu-android
+          path: salida/

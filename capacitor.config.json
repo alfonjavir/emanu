@@ -1,0 +1,3 @@
+{"appId":"com.dathalex.emanu","appName":"Emanú","webDir":"www",
+ "android":{"backgroundColor":"#eaf7ef","allowMixedContent":false},
+ "server":{"androidScheme":"https"}}
