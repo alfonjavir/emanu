@@ -5,6 +5,9 @@ on:
     branches: [main]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -56,3 +59,12 @@ jobs:
         with:
           name: Emanu-android
           path: salida/
+
+      - name: Publicar el APK para descargar
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: Emanú ${{ github.run_number }}
+          body: "Instala Emanu.apk en la tablet Android (permite instalar apps de origen desconocido)."
+          files: salida/*
+          make_latest: true
