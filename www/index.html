@@ -257,7 +257,7 @@ const LK={k:'c','ñ':'nn',y:'ll'};const letK=x=>LK[x]||x;const letC=x=>'let_'+le
 const LEXW={a:'avion',o:'oso',u:'uva',m:'mano',s:'sol',l:'luna',n:'nube',p:'pato',t:'tomate',b:'barco',c:'casa',qu:'queso',r:'pera',rr:'perro',g:'gato',ch:'chocolate',nn:'pina',ll:'llave',h:'helado',e:'elefante'};
 const notEx=(x,pool)=>pool.filter(w=>w!==LEXW[letK(x)]);
 const NUMS=['','uno','dos','tres','cuatro','cinco','seis','siete','ocho','nueve'];
-const SEG={oso:'o. s. o.',mano:'m. a. n. o.',mono:'m. o. n. o.'};
+const SEG={oso:'o. s. o.',mano:'m. a. n. o.',mono:'m. o. n. o.',sol:'s. o. l.',luna:'l. u. n. a.'};
 const SEP={sol:'sol',luna:'lu. na.',casa:'ca. sa.',mariposa:'ma. ri. po. sa.'};
 const txt=c=>{if(AUD[c])return AUD[c];const [k,...r]=c.split('_'),v=r.join('_');
   if(k==='fon')return FON[v]||v;if(k==='let'&&LETX[v])return LETX[v][0]+', de '+LETX[v][1]+'.';if(k==='num')return NUMS[+v];if(k==='seg')return SEG[v]||v;
@@ -268,7 +268,7 @@ try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
 let tok=0,curAudio=null;
 function stopAudio(){tok++;try{if(curAudio){curAudio.pause();curAudio=null}}catch(e){}try{speechSynthesis.cancel()}catch(e){}}
 function sayP(t,rate){return new Promise(res=>{let ok=false;const fin=()=>{if(!ok){ok=true;res()}};try{const u=new SpeechSynthesisUtterance(t);u.lang=VOICE?VOICE.lang:'es-ES';if(VOICE)u.voice=VOICE;u.rate=rate;u.onend=fin;u.onerror=fin;speechSynthesis.speak(u)}catch(e){}setTimeout(fin,900+t.length*75)})}
-const SEGF={oso:'o s o',mano:'m a n o',mono:'m o n o'};
+const SEGF={oso:'o s o',mano:'m a n o',mono:'m o n o',sol:'s o l',luna:'l u n a'};
 function playOne(code,my){return new Promise(res=>{if(my!==tok)return res();if(code.startsWith('seg_')&&SEGF[code.slice(4)]){(async()=>{for(const p of SEGF[code.slice(4)].split(' ')){if(my!==tok)break;await playOne('fon_'+p,my);await new Promise(r=>setTimeout(r,380))}res()})();return}const t=txt(code),rate=/^(fon|seg|num|pse|opt|pal)_/.test(code)?.7:.9;let ok=false;const fin=()=>{if(!ok){ok=true;res()}};
   try{const a=new Audio('audio/'+code+'.mp3');curAudio=a;if(S&&S.prog&&pf('speech')){a.preservesPitch=true;a.playbackRate=.9}a.onended=fin;a.onerror=()=>{if(my===tok)sayP(t,rate).then(fin);else fin()};const pr=a.play();if(pr&&pr.catch)pr.catch(()=>{if(!ok&&my===tok)sayP(t,rate).then(fin)})}catch(e){sayP(t,rate).then(fin)}})}
 async function play(codes,gap=250){stopAudio();const my=tok;for(const c of [].concat(codes)){if(my!==tok)return;await playOne(c,my);await new Promise(r=>setTimeout(r,gap))}}
