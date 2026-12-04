@@ -252,7 +252,7 @@ ev_est_intro:'Cuando veas una estrella, ¡tócala rápido! Pero si ves una nube,
 ev_hoja_intro:'Busca todas las hojas verdes y tócalas. Solo las hojas verdes. ¡No toques las otras figuras!',ev_hoja_tip:'Busca como cuando lees: de izquierda a derecha, fila por fila.',
 ev_num_intro:'Voy a decir unos números. Escucha bien y tócalos en el mismo orden.',ev_num_ejemplo:'Por ejemplo: tres... siete. Toco el tres y luego el siete.',ev_num_reves:'¡Ahora es más difícil! Toca los números al revés, empezando por el último.',ev_num_reves_ejemplo:'Por ejemplo: dos... cinco. Al revés es cinco y luego dos.',ev_num_mas:'¡Muy bien! Ahora con un número más.'};
 const FON={a:'aaa',e:'eee',i:'iii',o:'ooo',u:'uuu',m:'mmm',p:'p',s:'sss',l:'lll',t:'t',n:'nnn',d:'d',r:'r',f:'fff',b:'b',ch:'ch',g:'g',j:'jjj',k:'k'};
-const LETX={a:['a','avión'],e:['e','elefante'],i:['i','iguana'],o:['o','oso'],u:['u','uva'],m:['mmm','mano'],s:['sss','sol'],l:['ele','luna'],f:['fff','foca'],n:['ene','nube'],p:['pe','pato'],t:['te','tomate'],d:['de','dedo'],b:['be','barco'],c:['ca','casa'],qu:['que','queso'],r:['erre suave','pera'],rr:['rrr','perro'],g:['ga','gato'],j:['jota','jirafa'],ch:['che','chocolate'],nn:['eñe','piña'],ll:['elle','llave'],y:['ye','yoyo'],h:['hache','helado']};
+const LETX={a:['a','avión'],e:['e','elefante'],i:['i','iguana'],o:['o','oso'],u:['u','uva'],m:['mmm','mano'],s:['sss','sol'],l:['ele','luna'],f:['fff','foca'],n:['ene','nube'],p:['pe','pato'],t:['te','tomate'],d:['de','dedo'],b:['be','barco'],c:['ca','casa'],qu:['que','queso'],r:['erre suave','pera'],rr:['rrr','perro'],g:['ga','gato'],j:['jota','jirafa'],ch:['che','chocolate'],nn:['eñe','piña'],ll:['elle','llave'],y:['ye','yoyo'],h:['La hache no suena','helado']};
 const LK={k:'c','ñ':'nn',y:'ll'};const letK=x=>LK[x]||x;const letC=x=>'let_'+letK(x);
 const LEXW={a:'avion',o:'oso',u:'uva',m:'mano',s:'sol',l:'luna',n:'nube',p:'pato',t:'tomate',b:'barco',c:'casa',qu:'queso',r:'pera',rr:'perro',g:'gato',ch:'chocolate',nn:'pina',ll:'llave',h:'helado',e:'elefante'};
 const notEx=(x,pool)=>pool.filter(w=>w!==LEXW[letK(x)]);
@@ -260,7 +260,7 @@ const NUMS=['','uno','dos','tres','cuatro','cinco','seis','siete','ocho','nueve'
 const SEG={oso:'o. s. o.',mano:'m. a. n. o.',mono:'m. o. n. o.',sol:'s. o. l.',luna:'l. u. n. a.'};
 const SEP={sol:'sol',luna:'lu. na.',casa:'ca. sa.',mariposa:'ma. ri. po. sa.'};
 const txt=c=>{if(AUD[c])return AUD[c];const [k,...r]=c.split('_'),v=r.join('_');
-  if(k==='fon')return FON[v]||v;if(k==='let'&&LETX[v])return LETX[v][0]+', de '+LETX[v][1]+'.';if(k==='num')return NUMS[+v];if(k==='seg')return SEG[v]||v;
+  if(k==='fon')return FON[v]||v;if(k==='let'&&LETX[v])return v==='h'?'La hache no suena, como en helado.':LETX[v][0]+', de '+LETX[v][1]+'.';if(k==='num')return NUMS[+v];if(k==='seg')return SEG[v]||v;
   if(k==='pal')return v.endsWith('_sep')?(SEP[v.slice(0,-4)]||v.slice(0,-4)):(PIC[v]?PIC[v][1]:v);
   if(k==='col'||k==='opt'||k==='pse')return v;return c};
 let VOICE=null;const pickVoice=()=>{try{const vs=speechSynthesis.getVoices();VOICE=vs.find(v=>/es[-_](EC|419|MX|US|CO|PE)/i.test(v.lang))||vs.find(v=>/^es/i.test(v.lang))||null}catch(e){}};
