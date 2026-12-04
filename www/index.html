@@ -225,6 +225,111 @@ const P1=12,P2=27;
 
 /* ---------- audio: recorded file by code, synthetic voice as fallback ---------- */
 const AUD={
+adi_13:"Tiene bigotes, dice miau y le gusta tomar leche.",
+adi_14:"Es grande, dice muu y nos da leche.",
+adi_15:"Nada en el lago, tiene plumas y dice cua cua.",
+adi_16:"Tiene una melena grande y dicen que es el rey de la selva.",
+adi_17:"Es enorme, tiene orejas grandes y una trompa larga.",
+adi_18:"Vuela de flor en flor y hace miel.",
+adi_19:"Vive en el mar y tiene ocho brazos.",
+adi_20:"Camina muy despacio y lleva su casa en la espalda.",
+adi_21:"Tiene el cuello más largo de todos los animales.",
+adi_22:"Sale de noche, tiene ojos muy grandes y dice uh uh.",
+adi_23:"Es amarillo y largo, y le quitamos la cáscara para comerlo.",
+adi_24:"Por fuera es verde y por dentro es roja, con semillas negras.",
+adi_25:"Es amarillo, es muy ácido y sirve para hacer limonada.",
+adi_26:"Lo hacen en la panadería y lo comemos en el desayuno.",
+adi_27:"Lo pone la gallina y por dentro tiene una yema amarilla.",
+adi_28:"Tiene velas encima y la comemos en los cumpleaños.",
+adi_29:"Es anaranjada, crece debajo de la tierra y al conejo le encanta.",
+adi_30:"Tiene granos amarillos y con él se hace el canguil.",
+adi_31:"Tiene cuatro ruedas y un volante, y nos lleva por la calle.",
+adi_32:"Vuela con unas aspas que giran encima de él.",
+adi_33:"Flota en el agua y lleva personas por el mar.",
+adi_34:"Va sobre rieles y tiene muchos vagones.",
+adi_35:"Es grande, lleva a muchas personas y para en cada parada.",
+adi_36:"Brilla de noche en el cielo y se ve pequeña porque está muy lejos.",
+adi_37:"Es blanca y suave, flota en el cielo y a veces trae lluvia.",
+adi_38:"Sale después de la lluvia y tiene muchos colores.",
+adi_39:"Tiene tronco, ramas y hojas, y nos da sombra.",
+adi_40:"Es una montaña que a veces echa humo y fuego.",
+adi_41:"Es redonda, rebota y con ella jugamos fútbol.",
+adi_42:"Lo golpeas con dos palitos y hace pum pum.",
+adi_43:"Tiene cuerdas y con ella tocamos canciones.",
+adi_44:"Tiene hojas con letras y dibujos, y nos cuenta historias.",
+adi_45:"En ella dormimos todas las noches.",
+cue_4:"Martina fue a la granja de su abuelo. Allí vio una vaca, tres gallinas y una oveja blanca. La oveja se escondió detrás del establo porque tenía miedo del perro. Martina le dio pasto y la oveja se acercó despacito. Desde ese día, la oveja sigue a Martina por toda la granja.",
+cue_4_p1:"¿A dónde fue Martina?",
+cue_4_p2:"¿De qué color era la oveja?",
+cue_4_p3:"¿Qué le dio Martina a la oveja?",
+cue_4_p4:"¿Por qué se escondió la oveja?",
+cue_4_p5:"¿Por qué la oveja ahora sigue a Martina?",
+cue_5:"Mateo quería preparar una ensalada de frutas para su mamá. Con ayuda de su papá, cortó una sandía, un mango y unas uvas. Se le olvidaron los limones, así que corrió a la tienda. Cuando su mamá llegó del trabajo, encontró la mesa lista y le dio un abrazo muy fuerte.",
+cue_5_p1:"¿Qué quería preparar Mateo?",
+cue_5_p2:"¿Quién le ayudó a cortar las frutas?",
+cue_5_p3:"¿Qué se le olvidó?",
+cue_5_p4:"¿Por qué corrió a la tienda?",
+cue_5_p5:"¿Por qué la mamá le dio un abrazo?",
+cue_6:"Sofía miraba el cielo con su telescopio. Esa noche vio la luna llena y un planeta con anillos. De pronto, una estrella fugaz cruzó el cielo. Sofía cerró los ojos y pidió un deseo: ser astronauta. Al día siguiente dibujó un cohete y lo pegó en la pared de su cuarto.",
+cue_6_p1:"¿Con qué miraba Sofía el cielo?",
+cue_6_p2:"¿Cómo estaba la luna?",
+cue_6_p3:"¿Qué dibujó Sofía al día siguiente?",
+cue_6_p4:"¿Por qué Sofía cerró los ojos?",
+cue_6_p5:"¿Por qué dibujó un cohete?",
+cue_7:"Daniel plantó una semilla de girasol en una maceta. Todos los días le ponía un poco de agua y la dejaba junto a la ventana, donde entraba el sol. Una semana después salió una hojita verde. Al mes, el girasol ya era más alto que Daniel. Su hermana le tomó una foto para mostrarla en la escuela.",
+cue_7_p1:"¿Qué plantó Daniel?",
+cue_7_p2:"¿Dónde dejaba la maceta?",
+cue_7_p3:"¿Quién le tomó una foto?",
+cue_7_p4:"¿Por qué dejaba la maceta junto a la ventana?",
+cue_7_p5:"¿Por qué creció tanto el girasol?",
+cue_8:"Valentina y Nico jugaban con una cometa en el parque. El viento soplaba fuerte y la cometa subió muy alto. De repente, el hilo se enredó en un árbol. Nico quería jalar con fuerza, pero Valentina le dijo que esperaran. El viento cambió y la cometa se soltó sola. Los dos saltaron de alegría.",
+cue_8_p1:"¿Con qué jugaban Valentina y Nico?",
+cue_8_p2:"¿Dónde se enredó el hilo?",
+cue_8_p3:"¿Qué hicieron al final?",
+cue_8_p4:"¿Por qué la cometa subió tan alto?",
+cue_8_p5:"¿Por qué fue bueno esperar?",
+cue_9:"En la clase de Lucas, la maestra leía un cuento sobre un dinosaurio. Lucas quería hablar, pero levantó la mano y esperó su turno. Cuando la maestra le dio la palabra, Lucas contó que había visto un dinosaurio gigante en el museo. Todos aplaudieron y la maestra le puso una estrella en el cuaderno.",
+cue_9_p1:"¿Sobre qué era el cuento?",
+cue_9_p2:"¿Qué hizo Lucas antes de hablar?",
+cue_9_p3:"¿Dónde vio Lucas el dinosaurio?",
+cue_9_p4:"¿Por qué la maestra le dio la palabra?",
+cue_9_p5:"¿Por qué le pusieron una estrella?",
+cue_10:"Paula fue a la playa con su familia. En la arena encontró un cangrejo que caminaba de lado. Su papá le explicó que el cangrejo vive cerca del mar. Paula lo miró un rato y luego lo dejó ir junto a las olas. Después hizo un castillo de arena con una bandera.",
+cue_10_p1:"¿A dónde fue Paula?",
+cue_10_p2:"¿Cómo caminaba el cangrejo?",
+cue_10_p3:"¿Qué hizo Paula después?",
+cue_10_p4:"¿Por qué Paula dejó ir al cangrejo junto a las olas?",
+cue_10_p5:"¿Por qué el papá le explicó sobre el cangrejo?",
+cue_11:"Samuel escuchó una sirena en la calle. Era una ambulancia que iba muy rápido. Los carros se movieron a un lado para dejarla pasar. La mamá de Samuel le explicó que la ambulancia lleva a las personas enfermas al hospital. Samuel dijo que de grande quiere manejar una ambulancia para ayudar a la gente.",
+cue_11_p1:"¿Qué escuchó Samuel?",
+cue_11_p2:"¿Qué hicieron los carros?",
+cue_11_p3:"¿A dónde lleva la ambulancia a las personas enfermas?",
+cue_11_p4:"¿Por qué los carros se movieron a un lado?",
+cue_11_p5:"¿Por qué Samuel quiere manejar una ambulancia?",
+cue_12:"La abuela de Emilio hace pan los domingos. Emilio mezcla la harina con agua y la abuela amasa. Mientras el pan se cocina en el horno, la casa huele delicioso. Emilio espera sin abrir el horno, porque la abuela le enseñó que si lo abre, el pan no crece. Al final comen pan caliente con chocolate.",
+cue_12_p1:"¿Qué día hace pan la abuela?",
+cue_12_p2:"¿Qué mezcla Emilio?",
+cue_12_p3:"¿Con qué comen el pan?",
+cue_12_p4:"¿Por qué Emilio no abre el horno?",
+cue_12_p5:"¿Por qué la casa huele delicioso?",
+cue_13:"Ana y su papá subieron a una montaña muy alta. Hacía frío, así que Ana llevaba gorro y guantes. Desde arriba vieron un volcán con nieve en la punta. Ana estaba cansada, y su papá le dijo que descansaran un poco y tomaran agua. Después siguieron caminando y llegaron a una laguna azul.",
+cue_13_p1:"¿A dónde subieron Ana y su papá?",
+cue_13_p2:"¿Qué tenía el volcán en la punta?",
+cue_13_p3:"¿A dónde llegaron al final?",
+cue_13_p4:"¿Por qué Ana llevaba gorro y guantes?",
+cue_13_p5:"¿Por qué descansaron un poco?",
+cue_14:"Rosa armó un robot con cajas de cartón. Le puso dos botones como ojos y una tapa como nariz. Cuando lo terminó, el robot no se movía. Rosa se puso triste, pero su hermano le dijo que podían jugar a que el robot hablaba. Rosa le puso una voz chistosa al robot y jugaron toda la tarde.",
+cue_14_p1:"¿Con qué armó Rosa el robot?",
+cue_14_p2:"¿Qué usó para los ojos?",
+cue_14_p3:"¿Quién jugó con Rosa?",
+cue_14_p4:"¿Por qué Rosa se puso triste?",
+cue_14_p5:"¿Por qué jugaron toda la tarde?",
+cue_15:"Gabriel encontró un pollito mojado debajo de la lluvia. Lo envolvió en una toalla y lo puso cerca de una lámpara para que se calentara. Al rato, el pollito empezó a piar y a caminar. Gabriel buscó a la gallina por todo el patio y la encontró detrás de la casa. El pollito corrió hacia su mamá.",
+cue_15_p1:"¿Qué encontró Gabriel?",
+cue_15_p2:"¿Con qué lo envolvió?",
+cue_15_p3:"¿Dónde estaba la gallina?",
+cue_15_p4:"¿Por qué lo puso cerca de la lámpara?",
+cue_15_p5:"¿Por qué el pollito corrió?",
 gen_primera_vez:'Hola, soy Brotito. Soy una semillita y voy a crecer contigo. Cada vez que juegues, yo creceré un poquito. ¡Empecemos!',
 gen_hola_01:'¡Hola! Soy Brotito. Qué alegría verte.',gen_hola_02:'¡Volviste! Te estaba esperando.',gen_hola_04:'¡Hola otra vez! Hoy vamos a crecer juntos.',
 fb_bien_01:'¡Muy bien!',fb_bien_02:'¡Eso es!',fb_bien_03:'¡Lo lograste!',fb_bien_04:'¡Excelente!',fb_bien_05:'¡Sí, correcto!',fb_bien_06:'¡Qué bien lo hiciste!',fb_bien_07:'¡Bravo!',fb_bien_08:'¡Genial!',fb_bien_09:'¡Perfecto!',fb_bien_10:'¡Así se hace!',
@@ -258,7 +363,7 @@ const LEXW={a:'avion',o:'oso',u:'uva',m:'mano',s:'sol',l:'luna',n:'nube',p:'pato
 const notEx=(x,pool)=>pool.filter(w=>w!==LEXW[letK(x)]);
 const NUMS=['','uno','dos','tres','cuatro','cinco','seis','siete','ocho','nueve'];
 const SEG={oso:'o. s. o.',mano:'m. a. n. o.',mono:'m. o. n. o.',sol:'s. o. l.',luna:'l. u. n. a.'};
-const SEP={sol:'sol',luna:'lu. na.',casa:'ca. sa.',mariposa:'ma. ri. po. sa.'};
+const SEP={tigre:"ti, gre.",cerdo:"cer, do.",pollo:"po, llo.",ballena:"ba, lle, na.",pulpo:"pul, po.",abeja:"a, be, ja.",loro:"lo, ro.",zorro:"zo, rro.",lobo:"lo, bo.",oveja:"o, ve, ja.",jirafa:"ji, ra, fa.",gallina:"ga, lli, na.",sopa:"so, pa.",limon:"li, món.",coco:"co, co.",galleta:"ga, lle, ta.",torta:"tor, ta.",zanahoria:"za, na, ho, ria.",papa:"pa, pa.",cereza:"ce, re, za.",mango:"man, go.",carro:"ca, rro.",moto:"mo, to.",planeta:"pla, ne, ta.",montana:"mon, ta, ña.",ola:"o, la.",girasol:"gi, ra, sol.",tambor:"tam, bor.",robot:"ro, bot.",dado:"da, do.",guitarra:"gui, ta, rra.",cometa:"co, me, ta.",sol:'sol',luna:'lu. na.',casa:'ca. sa.',mariposa:'ma. ri. po. sa.'};
 const txt=c=>{if(AUD[c])return AUD[c];const [k,...r]=c.split('_'),v=r.join('_');
   if(k==='fon')return FON[v]||v;if(k==='let'&&LETX[v])return v==='h'?'La hache no suena, como en helado.':LETX[v][0]+', de '+LETX[v][1]+'.';if(k==='num')return NUMS[+v];if(k==='seg')return SEG[v]||v;
   if(k==='pal')return v.endsWith('_sep')?(SEP[v.slice(0,-4)]||v.slice(0,-4)):(PIC[v]?PIC[v][1]:v);
@@ -311,7 +416,7 @@ const IC={
 const ico=k=>`<svg viewBox="0 0 48 48" aria-hidden="true">${IC[k]}</svg>`;
 const SPK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
 /* picture bank: code -> [emoji, word] */
-const PIC={sol:['☀️','sol'],pan:['🍞','pan'],pez:['🐟','pez'],flor:['🌸','flor'],tren:['🚂','tren'],pie:['🦶','pie'],luz:['💡','luz'],casa:['🏠','casa'],luna:['🌙','luna'],pato:['🦆','pato'],gato:['🐱','gato'],perro:['🐶','perro'],mano:['✋','mano'],oso:['🐻','oso'],uva:['🍇','uva'],pera:['🍐','pera'],pina:['🍍','piña'],fresa:['🍓','fresa'],nube:['☁️','nube'],taza:['☕','taza'],vaca:['🐄','vaca'],mono:['🐒','mono'],sapo:['🐸','sapo'],queso:['🧀','queso'],hueso:['🦴','hueso'],leche:['🥛','leche'],huevo:['🥚','huevo'],cama:['🛏️','cama'],ojo:['👁️','ojo'],boca:['👄','boca'],globo:['🎈','globo'],barco:['⛵','barco'],libro:['📖','libro'],llave:['🔑','llave'],silla:['🪑','silla'],gorro:['🧢','gorro'],rosa:['🌹','rosa'],hoja:['🍃','hoja'],lapiz:['✏️','lápiz'],raton:['🐭','ratón'],avion:['✈️','avión'],arbol:['🌳','árbol'],pelota:['⚽','pelota'],tomate:['🍅','tomate'],zapato:['👟','zapato'],conejo:['🐰','conejo'],tortuga:['🐢','tortuga'],camisa:['👕','camisa'],helado:['🍦','helado'],regalo:['🎁','regalo'],caballo:['🐴','caballo'],manzana:['🍎','manzana'],cohete:['🚀','cohete'],platano:['🍌','plátano'],corazon:['❤️','corazón'],campana:['🔔','campana'],estrella:['⭐','estrella'],caracol:['🐌','caracol'],mariposa:['🦋','mariposa'],bicicleta:['🚲','bicicleta'],elefante:['🐘','elefante'],chocolate:['🍫','chocolate']};
+const PIC={leon:["🦁", "león"],tigre:["🐯", "tigre"],cerdo:["🐷", "cerdo"],pollo:["🐥", "pollo"],ballena:["🐋", "ballena"],delfin:["🐬", "delfín"],pulpo:["🐙", "pulpo"],abeja:["🐝", "abeja"],loro:["🦜", "loro"],buho:["🦉", "búho"],zorro:["🦊", "zorro"],lobo:["🐺", "lobo"],oveja:["🐑", "oveja"],jirafa:["🦒", "jirafa"],cangrejo:["🦀", "cangrejo"],gallina:["🐔", "gallina"],ardilla:["🐿️", "ardilla"],pinguino:["🐧", "pingüino"],dinosaurio:["🦕", "dinosaurio"],arroz:["🍚", "arroz"],sopa:["🍲", "sopa"],limon:["🍋", "limón"],sandia:["🍉", "sandía"],coco:["🥥", "coco"],galleta:["🍪", "galleta"],torta:["🎂", "torta"],maiz:["🌽", "maíz"],zanahoria:["🥕", "zanahoria"],papa:["🥔", "papa"],cereza:["🍒", "cereza"],mango:["🥭", "mango"],carro:["🚗", "carro"],bus:["🚌", "bus"],moto:["🛵", "moto"],camion:["🚚", "camión"],tractor:["🚜", "tractor"],helicoptero:["🚁", "helicóptero"],planeta:["🪐", "planeta"],ambulancia:["🚑", "ambulancia"],volcan:["🌋", "volcán"],montana:["⛰️", "montaña"],ola:["🌊", "ola"],cactus:["🌵", "cactus"],hongo:["🍄", "hongo"],lluvia:["🌧️", "lluvia"],nieve:["❄️", "nieve"],arcoiris:["🌈", "arcoíris"],girasol:["🌻", "girasol"],tambor:["🥁", "tambor"],robot:["🤖", "robot"],dado:["🎲", "dado"],guitarra:["🎸", "guitarra"],cometa:["🪁", "cometa"],trompeta:["🎺", "trompeta"],sol:['☀️','sol'],pan:['🍞','pan'],pez:['🐟','pez'],flor:['🌸','flor'],tren:['🚂','tren'],pie:['🦶','pie'],luz:['💡','luz'],casa:['🏠','casa'],luna:['🌙','luna'],pato:['🦆','pato'],gato:['🐱','gato'],perro:['🐶','perro'],mano:['✋','mano'],oso:['🐻','oso'],uva:['🍇','uva'],pera:['🍐','pera'],pina:['🍍','piña'],fresa:['🍓','fresa'],nube:['☁️','nube'],taza:['☕','taza'],vaca:['🐄','vaca'],mono:['🐒','mono'],sapo:['🐸','sapo'],queso:['🧀','queso'],hueso:['🦴','hueso'],leche:['🥛','leche'],huevo:['🥚','huevo'],cama:['🛏️','cama'],ojo:['👁️','ojo'],boca:['👄','boca'],globo:['🎈','globo'],barco:['⛵','barco'],libro:['📖','libro'],llave:['🔑','llave'],silla:['🪑','silla'],gorro:['🧢','gorro'],rosa:['🌹','rosa'],hoja:['🍃','hoja'],lapiz:['✏️','lápiz'],raton:['🐭','ratón'],avion:['✈️','avión'],arbol:['🌳','árbol'],pelota:['⚽','pelota'],tomate:['🍅','tomate'],zapato:['👟','zapato'],conejo:['🐰','conejo'],tortuga:['🐢','tortuga'],camisa:['👕','camisa'],helado:['🍦','helado'],regalo:['🎁','regalo'],caballo:['🐴','caballo'],manzana:['🍎','manzana'],cohete:['🚀','cohete'],platano:['🍌','plátano'],corazon:['❤️','corazón'],campana:['🔔','campana'],estrella:['⭐','estrella'],caracol:['🐌','caracol'],mariposa:['🦋','mariposa'],bicicleta:['🚲','bicicleta'],elefante:['🐘','elefante'],chocolate:['🍫','chocolate']};
 const READ=['sol','pan','pez','oso','uva','casa','luna','pato','gato','mano','taza','vaca','sapo','pera','nube','mono','tren','flor','perro','queso','huevo','cama','globo','barco','libro','llave','silla','hoja','raton','arbol','pelota','tomate','zapato','conejo','helado','regalo','caballo','manzana','tortuga','camisa','cohete','estrella','caracol','mariposa','elefante','bicicleta','chocolate'];
 
 /* ---------- parent content ---------- */
@@ -443,7 +548,7 @@ const variants=w=>{const swap=w.slice(2)+w.slice(0,2);const c=w[0];const sim=(SI
 async function tPse(done){await intro(LESS[7],['ev_mag_intro','ev_mag_ejemplo']);const t0=performance.now();
   const items=PSE.map((w,k)=>{const o=shuffle([w,...variants(w)]);return{prompt:k===0?['ins_magica','pse_'+w]:['pse_'+w],replay:['pse_'+w],opts:o.map(x=>({html:x,cls:'word'})),ans:o.indexOf(w)}});
   mc(items,{},r=>done({ok:r.ok,n:r.n,s:Math.round((performance.now()-t0)/1000)}))}
-const SENT=[['El perro come un','.','hueso',['cama','cielo']],['Mi mamá toma café en una','.','taza',['luna','pera']],['El pez vive en el','.','agua',['árbol','libro']],['De noche salen la luna y las','.','estrellas',['sillas','uvas']],['Me lavo las manos con agua y','.','jabón',['sol','tren']],['El pájaro tiene dos','.','alas',['ruedas','mesas']],['Cuando llueve uso un','.','paraguas',['helado','globo']],['Para dormir me acuesto en la','.','cama',['taza','nube']],['La vaca nos da','.','leche',['piedras','lápices']],['Si hace frío, me pongo un','.','abrigo',['barco','queso']]];
+const SENT=[['El perro come un','.','hueso',['cama','cielo']],['Mi mamá toma café en una','.','taza',['luna','pera']],['El pez vive en el','.','agua',['árbol','libro']],['De noche salen la luna y las','.','estrellas',['sillas','uvas']],['Me lavo las manos con agua y','.','jabón',['sol','tren']],['El pájaro tiene dos','.','alas',['ruedas','mesas']],['Cuando llueve uso un','.','paraguas',['helado','globo']],['Para dormir me acuesto en la','.','cama',['taza','nube']],['La vaca nos da','.','leche',['piedras','lápices']],['Si hace frío, me pongo un','.','abrigo',['barco','queso']],["El gato duerme en su", ".", "cama", ["nube", "sopa"]],["Con la escoba barremos el", ".", "piso", ["cielo", "queso"]],["El sol sale por la", ".", "mañana", ["mesa", "pelota"]],["Me pongo los zapatos en los", ".", "pies", ["ojos", "oídos"]],["Para escribir uso un", ".", "lápiz", ["plátano", "zapato"]],["La abeja hace", ".", "miel", ["pan", "ruido"]],["En el invierno hace mucho", ".", "frío", ["jugo", "pan"]],["El bombero apaga el", ".", "fuego", ["libro", "helado"]],["Con los ojos podemos", ".", "ver", ["comer", "saltar"]],["El tren va sobre los", ".", "rieles", ["árboles", "platos"]],["Para cortar el papel uso unas", ".", "tijeras", ["naranjas", "medias"]],["La gallina pone", ".", "huevos", ["zapatos", "piedras"]],["Cuando tengo sed tomo", ".", "agua", ["arena", "sal"]],["El conejo come", ".", "zanahorias", ["piedras", "sillas"]],["Por la noche me cepillo los", ".", "dientes", ["zapatos", "libros"]],["El doctor nos cura cuando estamos", ".", "enfermos", ["felices", "dormidos"]],["En la playa hay mucha", ".", "arena", ["nieve", "leche"]],["El pájaro hace su nido en el", ".", "árbol", ["río", "plato"]],["Abro la puerta con la", ".", "llave", ["cuchara", "pelota"]],["La vaca vive en la", ".", "granja", ["nube", "cocina"]],["Para ver de noche prendo la", ".", "luz", ["sopa", "mesa"]],["El pez nada en el", ".", "agua", ["cielo", "fuego"]],["Los niños juegan en el", ".", "parque", ["horno", "techo"]],["El perro mueve la", ".", "cola", ["mesa", "luna"]],["El helado es frío y", ".", "dulce", ["caliente", "duro"]],["Mi abuela me lee un", ".", "cuento", ["zapato", "carro"]],["El avión vuela por el", ".", "cielo", ["mar", "suelo"]],["Me lavo los dientes con pasta y", ".", "cepillo", ["tenedor", "globo"]],["En mi cumpleaños soplo las", ".", "velas", ["ruedas", "hojas"]],["Las plantas necesitan agua y", ".", "sol", ["ruido", "papel"]]];
 async function tSent(done){await intro(LESS[8],['ev_frase_intro','ev_frase_ejemplo']);const t0=performance.now(),LIM=120;let i=0,ok=0,timer=null,over=false;
   const finish=()=>{if(over)return;over=true;clearInterval(timer);stopFn=null;done({ok,n:SENT.length,s:Math.round(Math.min(LIM,(performance.now()-t0)/1000))})};
   const next=()=>{if(over)return;if(i>=SENT.length)return finish();const [a,b,w,d]=SENT[i];const o=shuffle([w,...d]);
@@ -672,17 +777,17 @@ cue_3_p1:'¿Quién le trajo el regalo a Pedro?',cue_3_p2:'¿De qué color era la
 Object.assign(FON,{rr:'rrr',nn:'ñ',y:'y',ch:'ch'});
 
 Object.assign(PIC,{rama:['🌿','rama'],jirafa:['🦒','jirafa']});
-const SYL={sol:1,pan:1,pez:1,flor:1,tren:1,pie:1,luz:1,pelota:3,tomate:3,zapato:3,conejo:3,tortuga:3,camisa:3,helado:3,regalo:3,caballo:3,manzana:3,cohete:3,platano:3,corazon:3,campana:3,estrella:3,caracol:3,jirafa:3,mariposa:4,bicicleta:4,elefante:4,chocolate:4};
+const SYL={ballena:3,abeja:3,oveja:3,jirafa:3,cangrejo:3,gallina:3,ardilla:3,pinguino:3,dinosaurio:4,sandia:3,galleta:3,zanahoria:4,cereza:3,bus:1,helicoptero:5,planeta:3,ambulancia:4,montana:3,arcoiris:4,girasol:3,guitarra:3,cometa:3,trompeta:3,sol:1,pan:1,pez:1,flor:1,tren:1,pie:1,luz:1,pelota:3,tomate:3,zapato:3,conejo:3,tortuga:3,camisa:3,helado:3,regalo:3,caballo:3,manzana:3,cohete:3,platano:3,corazon:3,campana:3,estrella:3,caracol:3,jirafa:3,mariposa:4,bicicleta:4,elefante:4,chocolate:4};
 for(const k in PIC)if(!SYL[k])SYL[k]=2;
-const SEPW=['sol','pan','pez','casa','luna','pato','mano','oso','uva','taza','cama','pelota','tomate','zapato','conejo','mariposa','elefante'];
+const SEPW=['sol','pan','pez','casa','luna','pato','mano','oso','uva','taza','cama','pelota','tomate','zapato','conejo','mariposa','elefante',"tigre","cerdo","pollo","ballena","pulpo","abeja","loro","zorro","lobo","oveja","jirafa","gallina","sopa","limon","coco","galleta","torta","zanahoria","papa","cereza","mango","carro","moto","planeta","montana","ola","girasol","tambor","robot","dado","guitarra","cometa"];
 for(const w of SEPW)SEP[w]=SEP[w]||w;
 const firstSound=w=>{const s=PIC[w][1].normalize('NFD').replace(/[̀-ͯ]/g,'');if(s.startsWith('ch'))return'ch';if(s.startsWith('ll'))return'y';if(s.startsWith('qu'))return'k';const c=s[0];if(c==='h')return null;if(c==='r')return'rr';if(c==='c')return'k';if(c==='z')return's';if(c==='v')return'b';return c};
 const lastSound=w=>{const s=PIC[w][1].normalize('NFD').replace(/[̀-ͯ]/g,'');const c=s.slice(-1);return c==='z'?'s':c};
 const RIMAS=[['gato','pato','zapato'],['queso','hueso'],['casa','taza'],['raton','corazon','avion'],['sol','caracol'],['tomate','chocolate'],['cama','rama']];
-const ADI=[['sol'],['perro'],['helado'],['pez'],['llave'],['luna'],['bicicleta'],['caracol'],['fresa'],['avion'],['mariposa'],['zapato']];
+const ADI=[['sol'],['perro'],['helado'],['pez'],['llave'],['luna'],['bicicleta'],['caracol'],['fresa'],['avion'],['mariposa'],['zapato'],["gato"],["vaca"],["pato"],["leon"],["elefante"],["abeja"],["pulpo"],["tortuga"],["jirafa"],["buho"],["platano"],["sandia"],["limon"],["pan"],["huevo"],["torta"],["zanahoria"],["maiz"],["carro"],["helicoptero"],["barco"],["tren"],["bus"],["estrella"],["nube"],["arcoiris"],["arbol"],["volcan"],["pelota"],["tambor"],["guitarra"],["libro"],["cama"]];
 const CUE={1:[['Lolo','Tomás','Pedro'],['Al parque','A la escuela','Al mar'],['Una pelota','Un globo','Un libro'],['Porque Tomás encontró a Lolo','Porque llovió','Porque comieron helado'],['Cerrar bien la puerta','Comprar un gato','Ir a la playa']],
  2:[['Una semilla','Una flor','Un árbol'],['Agua','Leche','Jugo'],['Brotito','Lolo','Ana'],['Porque la cuidó con agua y sol','Porque la pintó','Porque la guardó en un cajón'],['Crecerá y tendrá flores','Se volverá piedra','Se irá volando']],
- 3:[['Su abuela','Su papá','Su maestra'],['Roja','Azul','Verde'],['Dos','Una','Cinco'],['Feliz y orgulloso','Aburrido','Enojado'],['Que si te caes, te levantas y sigues','Que no hay que intentar','Que las bicicletas son malas']]};
+ 3:[['Su abuela','Su papá','Su maestra'],['Roja','Azul','Verde'],['Dos','Una','Cinco'],['Feliz y orgulloso','Aburrido','Enojado'],['Que si te caes, te levantas y sigues','Que no hay que intentar','Que las bicicletas son malas']],4:[["A la granja de su abuelo", "A la escuela", "A la playa"], ["Blanca", "Negra", "Café"], ["Pasto", "Leche", "Pan"], ["Porque tenía miedo del perro", "Porque tenía frío", "Porque quería dormir"], ["Porque Martina fue amable con ella", "Porque Martina le gritó", "Porque la oveja estaba perdida"]],5:[["Una ensalada de frutas", "Una sopa", "Una torta"], ["Su papá", "Su abuela", "Su hermana"], ["Los limones", "Las uvas", "El mango"], ["Porque se le olvidaron los limones", "Porque quería un helado", "Porque estaba lloviendo"], ["Porque Mateo le preparó una sorpresa", "Porque Mateo rompió un plato", "Porque Mateo se fue a dormir"]],6:[["Con un telescopio", "Con unas gafas", "Con una linterna"], ["Llena", "Escondida", "Roja"], ["Un cohete", "Un perro", "Una casa"], ["Porque iba a pedir un deseo", "Porque tenía sueño", "Porque le dolían"], ["Porque quiere ser astronauta", "Porque se lo pidió la maestra", "Porque no tenía papel"]],7:[["Una semilla de girasol", "Un árbol", "Una papa"], ["Junto a la ventana", "Debajo de la cama", "En el baño"], ["Su hermana", "Su perro", "Su abuelo"], ["Para que le diera el sol", "Para que no se mojara", "Para esconderla"], ["Porque Daniel lo cuidó todos los días", "Porque llovió una vez", "Porque lo pintó de amarillo"]],8:[["Con una cometa", "Con una pelota", "Con un robot"], ["En un árbol", "En una casa", "En un carro"], ["Saltaron de alegría", "Lloraron", "Se fueron a dormir"], ["Porque el viento soplaba fuerte", "Porque era muy pesada", "Porque Nico la lanzó"], ["Porque la cometa se soltó sin romperse", "Porque llegó la noche", "Porque se cansaron"]],9:[["Sobre un dinosaurio", "Sobre un gato", "Sobre el mar"], ["Levantó la mano y esperó", "Gritó muy fuerte", "Se salió de la clase"], ["En el museo", "En el parque", "En la televisión"], ["Porque esperó su turno", "Porque interrumpió", "Porque estaba dormido"], ["Porque esperó y compartió lo que sabía", "Porque llegó tarde", "Porque perdió el cuaderno"]],10:[["A la playa", "A la montaña", "Al cine"], ["De lado", "Saltando", "Hacia atrás"], ["Un castillo de arena", "Un dibujo", "Una sopa"], ["Porque el cangrejo vive cerca del mar", "Porque la mordió", "Porque era feo"], ["Para que Paula supiera dónde vive", "Para asustarla", "Para comprarlo"]],11:[["Una sirena", "Una canción", "Un perro"], ["Se movieron a un lado", "Se pararon en la mitad", "Pitaron fuerte"], ["Al hospital", "A la escuela", "Al parque"], ["Para dejar pasar a la ambulancia", "Porque estaba lloviendo", "Porque se acabó la calle"], ["Para ayudar a la gente", "Para ir muy rápido", "Para hacer ruido"]],12:[["Los domingos", "Los lunes", "Todos los días"], ["La harina con agua", "El azúcar con sal", "La leche con jugo"], ["Con chocolate", "Con sopa", "Con helado"], ["Porque el pan no crecería", "Porque está dormido", "Porque no alcanza"], ["Porque el pan se está cocinando", "Porque hay flores", "Porque llovió"]],13:[["A una montaña", "A un barco", "A un edificio"], ["Nieve", "Flores", "Una casa"], ["A una laguna azul", "A la playa", "A la escuela"], ["Porque hacía frío", "Porque llovía", "Porque era su cumpleaños"], ["Porque Ana estaba cansada", "Porque era de noche", "Porque se perdieron"]],14:[["Con cajas de cartón", "Con piedras", "Con hojas"], ["Dos botones", "Dos uvas", "Dos monedas"], ["Su hermano", "Su maestra", "Su gato"], ["Porque el robot no se movía", "Porque se rompió la mesa", "Porque perdió un zapato"], ["Porque se divirtieron imaginando", "Porque estaba lloviendo", "Porque no tenían tarea"]],15:[["Un pollito", "Un gato", "Una pelota"], ["Con una toalla", "Con una hoja", "Con un periódico"], ["Detrás de la casa", "En el techo", "En la tienda"], ["Para que se calentara", "Para que durmiera", "Para verlo mejor"], ["Porque vio a su mamá", "Porque tenía miedo de Gabriel", "Porque quería jugar"]]};
 SENT.push(['El sol sale de','.','día',['noche','agua']],['Uso el lápiz para','.','escribir',['nadar','dormir']],['El gato dice','.','miau',['guau','muu']],['Mi abuela me lee un','.','cuento',['zapato','plato']],['Las flores necesitan agua y','.','sol',['zapatos','sillas']],['Antes de comer me lavo las','.','manos',['orejas','sillas']]);
 const PSE3=['dimola','sacupe','lerafo','tumesi','bolito','alpe','ermo','ilsa','ontu','urpa'],PSE4=['plina','drefo','clamo','grusa','frepi','blado','trosi','glema','prute','crafo'];
 const TRAB=['flor','tren','globo','libro','fresa','platano','bicicleta','estrella'];
@@ -738,10 +843,13 @@ function genA3(l,r){const k=NOPT(r)+1,out=[];
   else if(l===2||l===3||l===4){if(l>2&&i%2){const P=l===3?PSE3:PSE4,w=pick(P);out.push({prompt:['ins_magica','pse_'+w],replay:['pse_'+w],...words(w,P,k-1)})}
    else{const pool=l===2?ALLW.filter(x=>SYL[x]<=2):l===3?ALLW.filter(x=>SYL[x]>=3):TRAB;const w=pickI(pool);out.push({prompt:i===0?['ins_lee_dibujo']:[],head:`<div class="target glass">${PIC[w][1]}</div>`,...pics(w,ALLW,k)})}}}
  return out}
+const CUET={1:'animales',2:'naturaleza',3:'juguetes',4:'animales',5:'comida',6:'espacio',7:'naturaleza',8:'juguetes',9:'escuela',10:'animales',11:'espacio',12:'comida',13:'naturaleza',14:'juguetes',15:'animales'};
+function pickStory(){const p=S.prog||{};const recent=p.cues||[];const all=Object.keys(CUE).map(Number);let pool=all.filter(n=>!recent.includes(n));if(!pool.length)pool=all;
+ const fav=pool.filter(n=>(p.int||[]).includes(CUET[n]));const n=fav.length&&Math.random()<.6?pick(fav):pick(pool);if(S.prog){p.cues=[n].concat(recent).slice(0,6)}return n}
 function genA4(l,r){const k=NOPT(r),out=[];
  if(l<=2){for(const i of shuffle([...ADI.keys()]).slice(0,6)){const a=ADI[i][0];out.push({prompt:l===1?(out.length?['adi_'+(i+1)]:['ins_escucha_frase','adi_'+(i+1)]):(out.length?[]:['ins_lee_frase']),replay:l===1?['adi_'+(i+1)]:['ins_lee_frase'],head:l===2?`<div class="sent glass">${esc(AUD['adi_'+(i+1)])}</div>`:'',...pics(a,ALLW,k)})}return out}
  if(l===3){for(const s of shuffle(SENT).slice(0,8)){const [a,b,w,d]=s;const o=shuffle([w,...d.slice(0,k-1)]);out.push({prompt:out.length?[]:['ins_completa'],head:`<div class="sent glass">${esc(a)} <b>&nbsp;</b>${esc(b)}</div>`,opts:o.map(x=>({html:esc(x),cls:'word'})),ans:o.indexOf(w)})}return out}
- const n=pick([1,2,3]),qs=l===4?[0,1,2]:[3,4];
+ const n=pickStory(),qs=l===4?[0,1,2]:[3,4];
  qs.forEach((q,j)=>{const op=CUE[n][q];const o=shuffle(op.slice(0,k));out.push({prompt:j===0?['ins_cuento','cue_'+n,'cue_'+n+'_p'+(q+1)]:['cue_'+n+'_p'+(q+1)],replay:['cue_'+n+'_p'+(q+1)],head:j===0?`<div class="sent glass" style="font-size:20px;text-align:left">${esc(AUD['cue_'+n])}</div>`:'',opts:o.map(x=>({html:esc(x),cls:'word'})),ans:o.indexOf(op[0])})});
  return out}
 
@@ -806,11 +914,11 @@ function runArea(id,done){const p=S.prog.areas[id],l=p.lvl,r=p.rep,A=AREAS.find(
   mc(items,{adapt:true,twoStep:pf('check')},res=>fin(res.ok/res.n))}}
 
 /* ---- personalisation: every parent answer changes how the games are built ---- */
-const INT=[{id:'animales',n:'Animales',e:'🐶',w:['perro','gato','pato','oso','pez','vaca','mono','sapo','conejo','tortuga','caballo','elefante','mariposa','raton','caracol']},
- {id:'comida',n:'Comida',e:'🍓',w:['pan','uva','pera','pina','fresa','queso','leche','huevo','manzana','platano','helado','chocolate','tomate']},
- {id:'espacio',n:'Espacio y vehículos',e:'🚀',w:['sol','luna','estrella','cohete','avion','barco','tren','bicicleta']},
- {id:'naturaleza',n:'Plantas y naturaleza',e:'🌳',w:['flor','arbol','hoja','rosa','nube','caracol','mariposa']},
- {id:'juguetes',n:'Juegos y juguetes',e:'🎈',w:['pelota','globo','regalo','campana','libro','lapiz']}];
+const INT=[{id:'animales',n:'Animales',e:'🐶',w:['perro','gato','pato','oso','pez','vaca','mono','sapo','conejo','tortuga','caballo','elefante','mariposa','raton','caracol',"leon","tigre","cerdo","pollo","ballena","delfin","pulpo","abeja","loro","buho","zorro","lobo","oveja","jirafa","cangrejo","gallina","ardilla","pinguino","dinosaurio"]},
+ {id:'comida',n:'Comida',e:'🍓',w:['pan','uva','pera','pina','fresa','queso','leche','huevo','manzana','platano','helado','chocolate','tomate',"arroz","sopa","limon","sandia","coco","galleta","torta","maiz","zanahoria","papa","cereza","mango"]},
+ {id:'espacio',n:'Espacio y vehículos',e:'🚀',w:['sol','luna','estrella','cohete','avion','barco','tren','bicicleta',"carro","bus","moto","camion","tractor","helicoptero","planeta","ambulancia"]},
+ {id:'naturaleza',n:'Plantas y naturaleza',e:'🌳',w:['flor','arbol','hoja','rosa','nube','caracol','mariposa',"volcan","montana","ola","cactus","hongo","lluvia","nieve","arcoiris","girasol"]},
+ {id:'juguetes',n:'Juegos y juguetes',e:'🎈',w:['pelota','globo','regalo','campana','libro','lapiz',"tambor","robot","dado","guitarra","cometa","trompeta"]}];
 const MOM=[['manana','En la mañana'],['mediodia','Después del almuerzo'],['tarde','En la tarde'],['noche','En la noche']];
 const pa=k=>S.p[k],hi=k=>typeof S.p[k]==='number'&&S.p[k]>=2,PG=()=>S.prog||{};
 const RULES=[
