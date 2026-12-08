@@ -33,8 +33,7 @@ jobs:
       - name: APK para instalar directo (Joaquín, familia, pruebas)
         working-directory: android
         run: |
-          chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon
+          chmod +x gradlew && test -n "${{ secrets.EMANU_DEBUG_KEYSTORE_BASE64 }}" || { echo "Falta el secreto EMANU_DEBUG_KEYSTORE_BASE64"; exit 1; }; echo "${{ secrets.EMANU_DEBUG_KEYSTORE_BASE64 }}" | base64 -d > "$RUNNER_TEMP/debug.keystore"; EMANU_DEBUG_KEYSTORE="$RUNNER_TEMP/debug.keystore" EMANU_DEBUG_STORE_PASSWORD='${{ secrets.EMANU_DEBUG_STORE_PASSWORD }}' EMANU_DEBUG_KEY_ALIAS='${{ secrets.EMANU_DEBUG_KEY_ALIAS }}' EMANU_DEBUG_KEY_PASSWORD='${{ secrets.EMANU_DEBUG_KEY_PASSWORD }}' ./gradlew assembleDebug --no-daemon
 
       - name: Firma para Play Store (solo si ya cargaste los secretos)
         if: ${{ env.HAS_KEY == 'true' }}
