@@ -1,0 +1,17 @@
+# Emanú — tipos de archivo y caché
+AddType application/manifest+json .webmanifest
+AddType font/woff2 .woff2
+AddType audio/mpeg .mp3
+<IfModule mod_headers.c>
+  <FilesMatch "\.(mp3|woff2|png)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "(index\.html|sw\.js|manifest\.webmanifest)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} off
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
