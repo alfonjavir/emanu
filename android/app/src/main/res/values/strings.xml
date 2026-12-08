@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Emanú</string>
+    <string name="title_activity_main">Emanú</string>
+    <string name="package_name">com.dathalex.emanu</string>
+    <string name="custom_url_scheme">com.dathalex.emanu</string>
+</resources>
