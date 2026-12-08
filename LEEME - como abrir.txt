@@ -1,0 +1,8 @@
+EMANÚ — PROBAR EN TU COMPUTADORA
+
+1. Abre esta carpeta "Emanu".
+2. Doble clic en  index.html  (se abre en tu navegador; mejor Chrome).
+3. No necesita internet.
+
+Revisar audios: doble clic en  revision.html
+El progreso se guarda en este navegador de esta computadora.
